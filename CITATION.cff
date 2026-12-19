@@ -1,0 +1,28 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: The Parties in our Heads: Misperceptions About Party Composition and Their Consequences"
+authors:
+  - given-names: "Doug"
+    family-names: "Ahler"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+repository-code: "https://github.com/soodoku/partisan_heads"
+url: "https://gsood.com/research/the-parties-in-our-heads-misperceptions-about-party-composition-and-their-consequences/"
+preferred-citation:
+  type: article
+  title: "The Parties in our Heads: Misperceptions About Party Composition and Their Consequences"
+  authors:
+    - given-names: "Doug"
+      family-names: "Ahler"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+  journal: "The Journal of Politics"
+  volume: "80"
+  issue: "3"
+  start: "964"
+  end: "981"
+  year: 2018
+  doi: "10.1086/697253"
+  url: "https://doi.org/10.1086/697253"
